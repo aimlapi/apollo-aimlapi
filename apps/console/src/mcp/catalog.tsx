@@ -104,6 +104,14 @@ export const CONNECTOR_LIST: readonly ConnectorDefinition[] = [
     description: 'Up-to-date library documentation',
     auth: 'none',
   },
+  {
+    name: 'aimlapi',
+    label: 'AI/ML API',
+    url: 'https://mcp.aimlapi.com/mcp',
+    description:
+      'Web, document, and social data tools plus 10,000+ models, billed per run',
+    auth: 'oauth',
+  },
 ];
 
 export function ConnectorCatalog({
